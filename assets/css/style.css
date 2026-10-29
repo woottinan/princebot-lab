@@ -1,0 +1,548 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color: #222;
+  background: #f5f5f7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Header */
+.site-header {
+  background: #111827;
+  color: #f9fafb;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.logo img {
+  height: 28px;
+  border-radius: 6px;
+}
+
+/* เดิมมีประมาณนี้อยู่แล้ว */
+.nav a {
+  margin-left: 16px;
+  font-size: 0.95rem;
+  opacity: 0.9;
+  text-decoration: none;
+
+  cursor: pointer; /* เปลี่ยนเป็นรูปมือ */
+  padding: 5px 10px; /* ให้มีพื้นที่คลิก */
+  border-radius: 10px; /* มน ๆ แบบ pill */
+  transition: background 0.2s, color 0.2s, opacity 0.2s; /* ทำให้เปลี่ยนนุ่ม ๆ */
+}
+
+/* ตอน hover หรือ focus (กด Tab) */
+.nav a:hover,
+.nav a:focus-visible {
+  opacity: 1;
+  background: rgba(248, 250, 252, 0.12); /* พื้นจาง ๆ */
+  color: #ffffff; /* สีตัวอักษรขาวขึ้นชัด ๆ */
+  text-decoration: none; /* ถ้าไม่อยากให้มีเส้นใต้ */
+}
+
+/* เผื่อใช้ keyboard: แสดงกรอบตอน focus */
+.nav a:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+/* Hero */
+.hero {
+  padding: 40px 0 32px;
+  background: linear-gradient(135deg, #0f172a, #1d283a);
+  color: #e5e7eb;
+}
+.hero-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 2rem;
+}
+
+.hero-logo {
+  height: 55px;
+  border-radius: 8px;
+}
+
+.hero-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.hero h1 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 2rem;
+}
+
+.hero-sub {
+  margin-top: 0;
+  margin-bottom: 16px;
+  max-width: 480px;
+  color: #cbd5f5;
+}
+
+.hero-actions .btn {
+  margin-right: 8px;
+  margin-bottom: 8px;
+}
+
+.hero-card {
+  background: rgba(15, 23, 42, 0.9);
+  border-radius: 12px;
+  padding: 16px 20px;
+  min-width: 525px;
+  max-width: 320px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+}
+
+.btn.primary {
+  background: #3b82f6;
+  color: white;
+}
+
+.btn.primary:hover {
+  filter: brightness(1.05);
+}
+
+.btn.outline {
+  border: 1px solid #3b82f6;
+  color: #3b82f6;
+}
+
+.btn.outline:hover {
+  background: rgba(148, 163, 184, 0.1);
+}
+
+.btn.font {
+  color: #2563eb;
+}
+
+.section {
+  padding: 32px 0;
+}
+
+.section-alt {
+  background: #e5e7eb;
+}
+
+.section h2 {
+  margin-top: 0;
+}
+
+/* Keep spacing consistent for subsection titles inside the same section */
+.section .grid-3 + h2 {
+  margin-top: 32px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  align-items: stretch; /* สำคัญ: ให้การ์ดยืดสูงเท่ากัน */
+}
+/* เปลี่ยนการ์ดดาวน์โหลดเป็น flex column */
+.card.download-card {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ระยะหัวข้อ/คำบรรยายในการ์ดเอกสาร */
+.card.download-card h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.card.download-card p {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+/* ดันปุ่มไปก้นการ์ด ให้ทุกใบอยู่ระดับเดียวกัน */
+.card.download-card .btn {
+  margin-top: auto; /* ตัวนี้แหละที่ดันลงล่าง */
+  align-self: flex-start; /* ให้ปุ่มชิดซ้าย (จะใช้ center ก็ได้) */
+}
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+}
+
+.site-footer {
+  padding: 16px 0;
+  font-size: 0.85rem;
+  color: #6b7280;
+  background: #f3f4f6;
+}
+.version-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 8px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.version-list li .btn {
+  width: 100%;
+  text-align: center;
+}
+
+.download-card ul {
+  padding-left: 18px;
+  margin: 8px 0 0;
+}
+
+.download-card ul li {
+  margin-bottom: 4px;
+}
+
+.hero.hero-download .hero-inner {
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+  min-height: 185px;
+}
+
+.hero.hero-download {
+  padding: 40px 0 32px;
+}
+
+.hero-download-text {
+  flex: 1 1 52%;
+  min-width: 0;
+}
+
+.hero-download-visual {
+  flex: 1 1 48%;
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 0;
+  padding-right: 56px;
+  margin-top: 0;
+  min-width: 0;
+}
+
+.hero-download-visual img {
+  width: min(100%, 360px);
+  height: 190px;
+  object-fit: cover;
+  object-position: right 86%;
+  display: block;
+  border-radius: 0;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 3px rgba(2, 6, 23, 0.78))
+    drop-shadow(0 14px 22px rgba(2, 6, 23, 0.9));
+}
+
+.hero-download .hero-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.hero-download .hero-logo {
+  height: 55px;
+  border-radius: 8px;
+}
+/* =========================
+   Hero เฉพาะหน้า courses
+========================= */
+.hero-courses {
+  /* ใช้พื้นเดียวกับ hero ปกติได้เลย ถ้าอยากให้เตี้ยลงก็ปรับ padding */
+  padding: 40px 0 32px;
+}
+
+.hero-courses-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+.hero-courses-text {
+  flex: 1 1 55%;
+}
+
+.hero-courses-illustration {
+  flex: 0 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.hero-courses-illustration img {
+  max-width: 260px;
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  margin-top: 4px; /* ขยับรูปให้สูงระดับเดียวกับหัวข้อ */
+}
+
+/* =========================
+   Cards & badges for courses
+========================= */
+
+.course-info-card p {
+  margin-bottom: 0;
+}
+
+.course-card {
+  position: relative;
+  padding-top: 24px;        /* เผื่อที่ด้านบนอีกนิด */
+}
+
+/* ป้ายระดับคอร์ส */
+.course-badge {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #22c55e;
+  color: #0f172a;
+  font-weight: 700;
+}
+
+/* ถ้าอยากให้สีต่างกันตามระดับก็ใช้คลาสเดิมได้เหมือนเดิม */
+.course-badge-mid {
+  background: #f97316;
+  color: #0f172a;
+}
+
+.course-badge-adv {
+  background: #38bdf8;
+  color: #0f172a;
+}
+
+/* ตรงนี้คือจุดสำคัญ: กันพื้นที่ด้านขวาให้ badge */
+.course-card h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  margin-right: 90px;   /* ปรับตัวเลขได้ 70–100px ตามความกว้างป้าย */
+  line-height: 1.3;
+}
+
+
+.course-desc {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+/* รายละเอียดคอร์สเป็น bullet สวย ๆ */
+.course-meta {
+  list-style: none;
+  padding-left: 0;
+  margin: 0 0 12px;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.course-meta li + li {
+  margin-top: 4px;
+}
+
+/* ปุ่มใน card คอร์ส */
+.course-card .btn {
+  margin-top: auto;
+}
+
+/* =========================
+   Responsive หน้า courses
+========================= */
+@media (max-width: 720px) {
+  .hero-courses-inner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-courses-text {
+    flex: 1 1 auto;
+  }
+
+  .hero-courses-illustration {
+    margin-top: 16px;
+  }
+}
+
+.download-links {
+  list-style: none; /* ตัดจุด bullet ออก */
+  padding-left: 0; /* เอาการเยื้องทางซ้ายของ ul ออก */
+  margin: 8px 0 0;
+}
+
+.download-links li + li {
+  margin-top: 5px; /* ระยะห่างระหว่างบรรทัด */
+}
+
+.download-links a {
+  display: inline-block;
+  color: #2563eb; /* น้ำเงิน */
+  font-weight: 700; /* ตัวหนา */
+  text-decoration: none;
+}
+
+.download-links a:hover {
+  text-decoration: underline; /* ถ้าไม่ชอบเส้นใต้เอาบรรทัดนี้ออกได้ */
+}
+
+@media (max-width: 720px) {
+  .hero-inner {
+    flex-direction: column;
+  }
+
+  .hero.hero-download .hero-inner {
+    min-height: 0;
+  }
+
+  .hero-download-visual {
+    justify-content: center;
+    padding-right: 0;
+    margin-top: 0;
+  }
+
+  .hero-download-visual img {
+    width: min(100%, 320px);
+    height: auto;
+    object-fit: contain;
+    object-position: center top;
+  }
+
+  .nav {
+    font-size: 0.85rem;
+  }
+}
+
+/* ===== simPicker Modal ===== */
+.sim-picker-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.65);
+  z-index: 1000;
+  align-items: center;
+  justify-content: center;
+}
+.sim-picker-overlay.open {
+  display: flex;
+}
+#simPickerBox {
+  position: relative;
+  background: #1e293b;
+  border-radius: 16px;
+  padding: 28px 28px 24px;
+  width: min(92vw, 360px);
+  box-shadow: 0 16px 48px rgba(0,0,0,0.55);
+  border: 1px solid #334155;
+}
+.sim-picker-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  color: #94a3b8;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+  line-height: 1;
+}
+.sim-picker-close:hover {
+  background: #334155;
+  color: #f1f5f9;
+}
+.sim-picker-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #f1f5f9;
+  margin: 0 0 20px;
+  padding-right: 32px;
+}
+.sim-picker-title img {
+  height: 30px;
+  border-radius: 6px;
+}
+.sim-picker-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.sim-picker-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1.5px solid #334155;
+  text-decoration: none;
+  color: #e2e8f0;
+  background: #0f172a;
+  transition: border-color 0.15s, background 0.15s;
+}
+.sim-picker-item:hover {
+  border-color: #3b82f6;
+  background: #1e3a5f;
+  color: #f1f5f9;
+}
+.sim-picker-item-icon {
+  font-size: 2rem;
+  line-height: 1;
+}
+.sim-picker-item-text strong {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 600;
+}

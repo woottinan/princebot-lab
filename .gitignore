@@ -1,0 +1,15 @@
+node_modules/
+*.bak
+*.bak2
+*.corrupted_bak
+PuppyBot6Simulator_backup.html
+
+# Large binary installers / archives (too big for GitHub)
+downloads/kbide/
+downloads/platform/
+downloads/driver-tool/*.exe
+downloads/driver-tool/*.UF2
+downloads/libraries/
+arduino/board-backup.zip
+arduino/PrinceBotRP2350-*.tar.bz2
+arduino/PrinceBotESP32-*.tar.bz2

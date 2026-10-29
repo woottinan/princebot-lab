@@ -1,0 +1,257 @@
+﻿<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="assets/img/princebot-logo5.png" />
+    <title>ดาวน์โหลด - PrinceBot Lab</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="logo">
+          <img src="assets/img/princebot-logo5.png" alt="PrinceBot Lab logo" />
+          <span>PrinceBot Lab</span>
+        </div>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+
+          <a href="https://www.princebotshop.com/" target="_blank" rel="noopener noreferrer">
+            Shop
+          </a>
+
+          <a
+            href="https://www.facebook.com/PrinceBotAndElectronics"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Contact
+          </a>
+
+          <a href="https://ide.princebot.co.th" target="_blank" rel="noopener noreferrer">PB-IDE</a>
+          <a href="MiniRobotSimulator.html" onclick="openSimPicker(event)">Robot Simulator</a>
+          <a href="https://console.princebot.co.th/login" target="_blank" rel="noopener noreferrer">IoT Console</a>
+          <a href="downloads.html">Downloads</a>
+
+          <div class="profile-menu" id="profileMenu" hidden>
+            <button
+              class="profile-trigger"
+              id="profileTrigger"
+              type="button"
+              aria-haspopup="true"
+              aria-expanded="false"
+              aria-controls="profileDropdown"
+            >
+              <span class="profile-label" id="profileLabel">Profile</span>
+              <span class="profile-avatar" id="profileAvatar" aria-hidden="true">PB</span>
+              <span class="profile-caret" aria-hidden="true">&#9662;</span>
+            </button>
+            <div class="profile-dropdown" id="profileDropdown" role="menu">
+              <a
+                id="profileDashboardLink"
+                href="/dashboard"
+                target="_blank"
+                rel="noopener noreferrer"
+                role="menuitem"
+                >Open Dashboard</a
+              >
+              <a
+                id="profileTokenLink"
+                href="/login"
+                target="_blank"
+                rel="noopener noreferrer"
+                role="menuitem"
+                >Change Token</a
+              >
+              <a id="profileLogoutLink" href="#" role="menuitem" hidden>Logout</a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero hero-download">
+        <div class="container">
+          <h1 class="hero-title">
+            <img
+              src="assets/img/princebot-logo5.png"
+              alt="PrinceBot Lab logo"
+              class="hero-logo"
+            />
+            <span>ดาวน์โหลดไฟล์ใช้งาน</span>
+          </h1>
+          <p class="hero-sub">
+            รวมไฟล์ที่จำเป็นสำหรับใช้งาน KBIDE ทั้งไฟล์ติดตั้งโปรแกรม บอร์ด ปลั๊กอิน และเครื่องมือเสริม
+            เพื่อใช้ในการเรียนรู้และประกอบการสอน
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2>KBIDE / Tools</h2>
+          <div class="grid-3">
+            <div class="card download-card">
+              <h3>KBIDE (Windows)</h3>
+              <ul class="download-links">
+				<li>
+                  <a href="downloads/kbide/programs/kbide Setup 2.1.9.exe" download>KBIDE 2.1.9 </a>
+                </li>
+				<li>
+                  <a href="downloads/kbide/programs/kbide Setup 2.1.8.exe" download>KBIDE 2.1.8 New!</a>
+                </li>
+				<li>
+                  <a href="downloads/kbide/programs/kbide Setup 2.1.7.exe" download>KBIDE 2.1.7 </a>
+                </li>
+				<li>
+                  <a href="downloads/kbide/programs/kbide Setup 2.1.6.exe" download>KBIDE 2.1.6 </a>
+                </li>
+				<li>
+                  <a href="downloads/kbide/programs/kbide Setup 2.1.5.exe" download>KBIDE 2.1.5 </a>
+                </li>
+				<li>
+                  <a href="downloads/kbide/programs/kbide Setup 2.1.4.exe" download>KBIDE 2.1.4</a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="card download-card">
+              <h3>KBIDE (MacOS)</h3>
+              <ul class="download-links">
+                <li>
+					<a href="https://princebot-kbide.sgp1.cdn.digitaloceanspaces.com/programs/mac/KBIDE-2.1.6-arm64.dmg" download>KBIDE 2.1.6 MacOs NEW!</a>
+					<a href="https://princebot-kbide.sgp1.cdn.digitaloceanspaces.com/programs/mac/KBIDE-2.1.6-x86_64.dmg" download>KBIDE 2.1.6 MacOs OLD</a>
+				</li>
+              </ul>
+            </div>
+
+            <div class="card download-card">
+              <h3>Driver / Tool</h3>
+              <ul class="download-links">
+				<li><a href="downloads/platform/arduino-esp32c3-fix.zip" download>arduino-esp32c3-fix</a></li>
+				<li><a href="downloads/driver-tool/NEW.UF2" download>Fixpuppybot6</a></li>
+                <li><a href="downloads/driver-tool/PBIDE-FlashTool.exe" download>PBIDE-FlashTool</a></li>
+                <li><a href="downloads/driver-tool/CP210x.zip" download>CP210x</a></li>
+                <li><a href="downloads/driver-tool/CH341SER.EXE" download>CH341SER</a></li>
+              </ul>
+            </div>
+            <div class="card download-card">
+              <h3>Example</h3>
+              <ul class="download-links">
+                <li><a href="downloads/driver-tool/ExampleQuickBoxDrop.bly" download>Example QuickBoxDrop</a></li>
+                <li><a href="downloads/driver-tool/ExampleBlockGridArena.bly" download>Example Grid Arena</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <h2>Boards / Plugins</h2>
+          <div class="grid-3">
+            <div class="card download-card">
+              <h3>ESP32 Series</h3>
+              <ul class="download-links">
+                <li><a href="downloads/boards/NKP_ONE.zip" download>NKP_ONE 3.3.0</a></li>
+                <li><a href="downloads/boards/NKP_V2.zip" download>NKP_V2 2.1.0</a></li>
+                <li><a href="downloads/boards/NKP_WIFI.zip" download>NKP_WIFI 1.0.0</a></li>
+                <li><a href="downloads/boards/ESPRobotV2.zip" download>ESPRobotV2 1.0.0</a></li>
+                <li><a href="downloads/boards/RapbitPro.zip" download>RapbitPro 1.0.0</a></li>
+                <li><a href="downloads/boards/Rapbit32.zip" download>Rapbit32 1.0.6</a></li>
+                <li><a href="downloads/boards/PicoMini.zip" download>PicoMini 3.3.0</a></li>
+              </ul>
+            </div>
+
+            <div class="card download-card">
+              <h3>RP2040/RP2350 Series</h3>
+              <ul class="download-links">
+                <li><a href="downloads/boards/PuppyBot.zip" download>PuppyBot 3.1.0</a></li>
+                <li><a href="downloads/boards/PuppyBot6.zip" download>PuppyBot6 3.4.0</a></li>
+                <li><a href="downloads/boards/MiniPuppy.zip" download>MiniPuppy 3.4.0</a></li>
+              </ul>
+            </div>
+
+            <div class="card download-card">
+              <h3>Plugins เพิ่มเติม</h3>
+              <ul class="download-links">
+                <li><a href="downloads/plugins/KB_Exten.zip" download>KB_Exten</a></li>
+                <li><a href="downloads/plugins/KB_ExtenV2.zip" download>KB_ExtenV2</a></li>
+                <li><a href="downloads/plugins/BlynkV2.zip" download>BlynkV2</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <h2>Arduino</h2>
+          <div class="grid-3">
+            <div class="card download-card">
+              <h3>Arduino Libraries</h3>
+              <ul class="download-links">
+                <li>
+                  <a href="downloads/libraries/PuppyBot6_Libraries_Installer.exe" download>PuppyBot6 1.1.0</a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="card download-card">
+              <h3>Arduino Example</h3>
+              <ul class="download-links">
+                <li>
+                  <a href="downloads/examp/PuppyBot-Exam-Arduino-.zip" download>PuppyBot example</a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="card download-card">
+              <h3>Arduino Boards</h3>
+              <ul class="download-links">
+                <li>
+                  <a
+                    href="https://www.canva.com/design/DAHB0m6_BbM/sl8UvMhSMF2xrboCa2aWaQ/edit?utm_content=DAHB0m6_BbM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    How to Install Arduino Boards
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© <span id="year"></span> PrinceBot Lab - Robotics & KBIDE</div>
+    </footer>
+
+    <!-- simPicker Modal -->
+    <div class="sim-picker-overlay" id="simPickerOverlay">
+      <div id="simPickerBox">
+        <button class="sim-picker-close" onclick="closeSimPicker()" aria-label="Close">✕</button>
+        <p class="sim-picker-title">
+          <img src="assets/img/princebot-logo5.png" alt="PrinceBot" />
+          Select Simulator Mode
+        </p>
+        <div class="sim-picker-grid">
+          <a class="sim-picker-item" href="MiniRobotSimulator.html" target="_blank" rel="noopener noreferrer">
+            <span class="sim-picker-item-icon">🤖</span>
+            <div class="sim-picker-item-text">
+              <strong>Text Code Simulator</strong>
+            </div>
+          </a>
+          <a class="sim-picker-item" href="PuppyBot6Simulator.html" target="_blank" rel="noopener noreferrer">
+            <span class="sim-picker-item-icon">🐾</span>
+            <div class="sim-picker-item-text">
+              <strong>Block Code Simulator</strong>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

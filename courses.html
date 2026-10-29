@@ -1,0 +1,262 @@
+﻿<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="assets/img/princebot-logo5.png" />
+    <title>คอร์สสอนออนไลน์ - PrinceBot Lab</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="logo">
+          <img src="assets/img/princebot-logo5.png" alt="PrinceBot Lab logo" />
+          <span>PrinceBot Lab</span>
+        </div>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+
+          <a href="https://www.princebotshop.com/" target="_blank" rel="noopener noreferrer">
+            Shop
+          </a>
+
+          <a
+            href="https://www.facebook.com/PrinceBotAndElectronics"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Contact
+          </a>
+
+          <a href="https://ide.princebot.co.th" target="_blank" rel="noopener noreferrer">PB-IDE</a>
+          <a href="MiniRobotSimulator.html" onclick="openSimPicker(event)">Robot Simulator</a>
+          <a href="https://console.princebot.co.th/login" target="_blank" rel="noopener noreferrer">IoT Console</a>
+          <a href="downloads.html">Downloads</a>
+
+          <div class="profile-menu" id="profileMenu" hidden>
+            <button
+              class="profile-trigger"
+              id="profileTrigger"
+              type="button"
+              aria-haspopup="true"
+              aria-expanded="false"
+              aria-controls="profileDropdown"
+            >
+              <span class="profile-label" id="profileLabel">Profile</span>
+              <span class="profile-avatar" id="profileAvatar" aria-hidden="true">PB</span>
+              <span class="profile-caret" aria-hidden="true">&#9662;</span>
+            </button>
+            <div class="profile-dropdown" id="profileDropdown" role="menu">
+              <a
+                id="profileDashboardLink"
+                href="/dashboard"
+                target="_blank"
+                rel="noopener noreferrer"
+                role="menuitem"
+                >Open Dashboard</a
+              >
+              <a
+                id="profileTokenLink"
+                href="/login"
+                target="_blank"
+                rel="noopener noreferrer"
+                role="menuitem"
+                >Change Token</a
+              >
+              <a id="profileLogoutLink" href="#" role="menuitem" hidden>Logout</a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero hero-courses">
+        <div class="container hero-courses-inner">
+          <div class="hero-courses-text">
+            <h1 class="hero-title">
+              <img
+                src="assets/img/princebot-logo5.png"
+                alt="PrinceBot Lab logo"
+                class="hero-logo"
+              />
+              <span>คอร์สสอนออนไลน์</span>
+            </h1>
+            <p class="hero-sub">
+              เรียนหุ่นยนต์และ IoT ด้วย KBIDE แบบออนไลน์ เหมาะสำหรับนักเรียน ครู และผู้ที่อยากเริ่มต้นจาก
+              block coding ไปสู่ C++ พร้อมตัวอย่างที่ใช้งานกับบอร์ดจริง เช่น NKP_ONE, PuppyBot,
+              ESP32 และ RP2040/RP2350
+            </p>
+            <div class="hero-actions">
+              <a
+                href="https://www.facebook.com/PrinceBotAndElectronics"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn primary"
+              >
+                สอบถาม / ลงทะเบียนคอร์ส
+              </a>
+              <a href="#course-list" class="btn outline">ดูรายการคอร์ส</a>
+            </div>
+          </div>
+
+          <div class="hero-courses-illustration"></div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <h2>เหมาะกับใคร?</h2>
+          <div class="grid-3">
+            <div class="card course-info-card">
+              <h3>ผู้เริ่มต้น (Beginner)</h3>
+              <p>
+                ยังไม่เคยใช้ KBIDE หรือเขียนโปรแกรมมาก่อน เริ่มจากการติดตั้งโปรแกรม ต่อบอร์ด
+                และทดลอง block coding เบื้องต้น
+              </p>
+            </div>
+            <div class="card course-info-card">
+              <h3>นักเรียน / นักศึกษา</h3>
+              <p>
+                มีพื้นฐาน Arduino หรือ C++ มาบ้าง และอยากต่อยอดเป็นโครงงานหุ่นยนต์ การแข่งขัน
+                หรือโปรเจกต์ด้าน IoT
+              </p>
+            </div>
+            <div class="card course-info-card">
+              <h3>ครู / วิทยากร</h3>
+              <p>
+                ต้องการเนื้อหาและตัวอย่างที่พร้อมนำไปสอนในห้องเรียน มีไฟล์ประกอบ
+                และชุดตัวอย่างสำหรับใช้งานจริง
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="course-list">
+        <div class="container">
+          <h2>รายการคอร์สสอนออนไลน์</h2>
+          <div class="grid-3">
+            <div class="card course-card">
+              <div class="course-badge">Beginner</div>
+              <h3>พื้นฐานหุ่นยนต์ ESP32 ด้วย KBIDE</h3>
+              <p class="course-desc">
+                เรียนรู้การติดตั้ง KBIDE การเชื่อมต่อบอร์ด NKP_ONE / ESP32 การใช้งานเซนเซอร์
+                และการสร้างโปรเจกต์พื้นฐานด้วยบล็อกโค้ด
+              </p>
+              <ul class="course-meta">
+                <li>ระยะเวลาเรียน: 6-8 ชั่วโมง</li>
+                <li>เหมาะสำหรับ: นักเรียนเริ่มต้น</li>
+                <li>รูปแบบ: วิดีโอ + ไฟล์ตัวอย่าง</li>
+              </ul>
+              <a
+                href="https://www.facebook.com/PrinceBotAndElectronics"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn outline"
+              >
+                ขอรายละเอียดคอร์ส
+              </a>
+            </div>
+
+            <div class="card course-card">
+              <div class="course-badge course-badge-mid">Intermediate</div>
+              <h3>PuppyBot & RP2350 Workshop</h3>
+              <p class="course-desc">
+                เจาะลึกการใช้งาน PuppyBot / PuppyBot6, IMU, PID และการควบคุมหุ่นยนต์อย่างแม่นยำ
+                บน KBIDE / KBProIDE
+              </p>
+              <ul class="course-meta">
+                <li>ระยะเวลาเรียน: 8-10 ชั่วโมง</li>
+                <li>เหมาะสำหรับ: ผู้มีพื้นฐาน KBIDE / Arduino</li>
+                <li>รูปแบบ: Workshop + โค้ดตัวอย่างจริง</li>
+              </ul>
+              <a
+                href="https://www.facebook.com/PrinceBotAndElectronics"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn outline"
+              >
+                ขอรายละเอียดคอร์ส
+              </a>
+            </div>
+
+            <div class="card course-card">
+              <div class="course-badge course-badge-adv">IoT</div>
+              <h3>IoT เบื้องต้นด้วย ESP32 และ KBIDE</h3>
+              <p class="course-desc">
+                สร้างโปรเจกต์ IoT เช่น ส่งข้อมูลเซนเซอร์ขึ้นคลาวด์ ทำ Dashboard
+                และควบคุมอุปกรณ์ผ่านเครือข่าย
+              </p>
+              <ul class="course-meta">
+                <li>ระยะเวลาเรียน: 6-8 ชั่วโมง</li>
+                <li>เหมาะสำหรับ: ม.ปลาย / อุดมศึกษา</li>
+                <li>รูปแบบ: วิดีโอ + ตัวอย่างโปรเจกต์</li>
+              </ul>
+              <a
+                href="https://www.facebook.com/PrinceBotAndElectronics"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn outline"
+              >
+                ขอรายละเอียดคอร์ส
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <h2>รูปแบบการเรียน</h2>
+          <div class="grid-3">
+            <div class="card course-info-card">
+              <h3>เรียนออนไลน์ยืดหยุ่น</h3>
+              <p>ดูวิดีโอย้อนหลังได้ตลอดเวลา เหมาะกับการเรียนควบคู่กับการทดลองจริง</p>
+            </div>
+            <div class="card course-info-card">
+              <h3>ไฟล์ตัวอย่างพร้อมใช้</h3>
+              <p>มีไฟล์ KBIDE โค้ดตัวอย่าง และเอกสารประกอบให้ดาวน์โหลด</p>
+            </div>
+            <div class="card course-info-card">
+              <h3>ซัพพอร์ตหลังเรียน</h3>
+              <p>สอบถามเพิ่มเติมผ่าน Facebook Page หรืออีเมลของ PrinceBot Lab ได้</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© <span id="year"></span> PrinceBot Lab - Robotics & KBIDE</div>
+    </footer>
+
+    <!-- simPicker Modal -->
+    <div class="sim-picker-overlay" id="simPickerOverlay">
+      <div id="simPickerBox">
+        <button class="sim-picker-close" onclick="closeSimPicker()" aria-label="Close">✕</button>
+        <p class="sim-picker-title">
+          <img src="assets/img/princebot-logo5.png" alt="PrinceBot" />
+          Select Simulator Mode
+        </p>
+        <div class="sim-picker-grid">
+          <a class="sim-picker-item" href="MiniRobotSimulator.html" target="_blank" rel="noopener noreferrer">
+            <span class="sim-picker-item-icon">🤖</span>
+            <div class="sim-picker-item-text">
+              <strong>Text Code Simulator</strong>
+            </div>
+          </a>
+          <a class="sim-picker-item" href="PuppyBot6Simulator.html" target="_blank" rel="noopener noreferrer">
+            <span class="sim-picker-item-icon">🐾</span>
+            <div class="sim-picker-item-text">
+              <strong>Block Code Simulator</strong>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
